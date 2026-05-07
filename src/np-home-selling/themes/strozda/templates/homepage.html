@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block head %}
+{{ super() }}
+   <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/{{ CSS_FILE }}" />
+{% endblock %}
+
+{% block html_lang %}{{ page.lang }}{% endblock %}
+
+{% block title %}{{ page.title|striptags }}{%endblock%}
+
+{% block body %}
+  <article>
+
+    <div id="lang-switch">
+      {% import 'translations.html' as translations with context %}
+      {{ translations.translations_for(page) }}
+    </div>
+
+    <header>
+      <h1>{{ page.title }}</h1>
+    </header>
+
+    {{ page.content }}
+
+  </article>
+{% endblock %}

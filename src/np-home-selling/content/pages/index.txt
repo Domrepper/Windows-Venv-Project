@@ -1,0 +1,66 @@
+title: <center> Willkommen im Herzen von Tarija 😊 Wo Lebensfreude zu Hause ist! 🍷✨ <center>
+lang: de
+status: hidden
+slug: index
+template: homepage
+gallery: {photo}gallery
+
+Erleben Sie Bolivien von seiner schönsten Seite: In unserem exklusiven Apartment in der Calle Ingavi – mitten im lebendigen historischen Zentrum.
+Vergessen Sie lange Wege! Nur 250 Meter von der prachtvollen Plaza Luis de Fuentes entfernt, wohnen Sie dort, wo das Herz der Stadt schlägt. Ob erstklassige Restaurants, charmante Cafés oder die berühmte Architektur Tarijas – von Ihrem neuen Zuhause aus erreichen Sie alles in nur wenigen Schritten. Unser Apartment ist der ideale Rückzugsort für Reisende, die modernen Komfort in einer geschichtsträchtigen Umgebung suchen.
+</br></br>
+
+## <center> Ihr modernes Zuhause mit Stil <center>
+
+
+![Alt Text]({static}Schlafzimmer_Hauptseite.jpg){: .image-process-large-photo}
+*<center> Diese gemütliche Schafzimmer ist mit allem Konfort ausgestattet </center>*
+
+
+
+Unsere brandneue, lichtdurchflutete Neubauwohnung im 2. Stock vereint funktionales Design mit höchster Lebensqualität:
+
+* Wohlfühlatmosphäre: Ca. 50 m² modern gestaltete Wohnfläche mit hervorragender natürlicher Belichtung.
+* Schlafen & Bad: 2 helle Schlafzimmer (inkl. einem gemütlichen Doppelbett) und ein stilvolles Badezimmer mit moderner Duschkabine.
+* Wohnen & Kulinarik: Eine voll ausgestattete Einbauküche und ein offener Wohn-Essbereich laden zum Kochen und Entspannen ein.
+* Komfort & Technik: Highspeed-WLAN für Home-Office oder Streaming, Klimaanlage, Heizung und ein moderner Aufzug.
+* Sicherheit & Extras: Das Gebäude ist mit Überwachungskameras gesichert. Zudem profitieren Sie von unserem praktischen, hauseigenen Wäscheservice. 
+</br></br>
+
+
+&nbsp;
+## <center> Tarija entdecken: Wein, Natur & Genuss <center>
+
+Von Ihrer Haustür aus liegt Ihnen das Beste, was das "andalusische Juwel" Boliviens zu bieten hat, zu Füßen:
+
+* 🍇 La Ruta del Vino: Tarija ist berühmt für die höchsten Weinberge der Welt. Besuchen Sie renommierte Bodegas wie Campos de Solana oder Magnus und verkosten Sie preisgekrönte Weine und den National-Aperitif Singani.
+* 🌊 Naturerlebnisse: Machen Sie einen Ausflug zum San Jacinto See. Genießen Sie in den Ufer-Restaurants fangfrischen Fisch oder eine entspannte Bootsfahrt vor traumhafter Kulisse.
+* 🏞️ Abenteuer pur: Die beeindruckenden Wasserfälle von Coquimbo oder der magische Chorro de Marquiri sind in kurzer Zeit erreichbar und perfekt für Wanderfreunde.
+* 🏛️ Kultur pur: Besuchen Sie die ikonische Casa Dorada (das goldene Haus) oder das geheimnisvolle Castillo Azul – beide Wahrzeichen liegen nur einen kurzen Spaziergang entfernt.
+* 🍹 Gastronomie: Tauchen Sie ein in die lokale Food-Szene. Probieren Sie das berühmte "Asado Tarijeño" in den zahlreichen Top-Restaurants direkt um die Ecke.  
+
+
+&nbsp;
+<divclass="img-strip" markdown="1">
+</br></br>
+<p class="gallery-link" markdown="1">[ <center> <b> Zur Galerie  <b> <center> ](gallery)</p> </div>
+
+</br></br>
+&nbsp;
+
+## <center> Jetzt Ihren Aufenthalt anfragen <center>
+
+
+Möchten Sie Tarija von seiner schönsten Seite erleben? Wir laden Sie herzlich zu einer persönlichen Besichtigung ein oder reservieren Ihnen direkt Ihren Wunschzeitraum.
+Kontaktieren Sie uns jetzt!
+Teilen Sie uns einfach mit, ab wann und für wie lange Sie bleiben möchten. Wir freuen uns darauf, Sie als Gast in Tarija begrüßen zu dürfen!
+
+
+</br></br>
+
+ <div style="text-align: center;">Ihr Gastgeber: Yerko – Immobilienverwaltung Tarija, Bolivien 🇧🇴 
+</div>
+</br></br>
+## <center> Kontakt <center> 
+
+<center> <b> E-Mail:</b> domrepnobi@gmail.com <center> 
+<center> <b> WhatsApp:</b> +591 63799412 <center>   

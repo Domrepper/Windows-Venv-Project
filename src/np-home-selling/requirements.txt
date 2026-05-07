@@ -1,0 +1,7 @@
+pelican[markdown]
+#pelican-featured-image
+pelican-image-process>=3.2.0
+pelican-linkclass
+pelican-photos
+# can't install pillow requirement
+#pelican-plugin-image-preview-thumbnailer

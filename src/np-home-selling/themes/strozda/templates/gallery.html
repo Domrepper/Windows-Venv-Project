@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block head %}
+{{ super() }}
+<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/{{ CSS_FILE }}" />
+<link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/gallery.css" />
+{% endblock %}
+
+{% block html_lang %}{{ page.lang }}{% endblock %}
+
+{% block title %}{{ page.title|striptags }}{%endblock%}
+
+{% block body %}
+<article>
+
+	<div id="lang-switch">
+		{% import 'translations.html' as translations with context %}
+		{{ translations.translations_for(page) }}
+	</div>
+
+	<header>
+		<h1>{{ page.title }}</h1>
+	</header>
+
+	{{ page.content }}
+
+	{% if page.photo_gallery %}
+	<div class="gallery">
+		{% for title, gallery in page.photo_gallery %}
+		{% for name, photo, thumb, exif, caption in gallery %}
+		<a href="{{ SITEURL }}/{{ photo }}" title="{{ name }}" exif="{{ exif }}" caption="{{ caption }}"><img src="{{ SITEURL }}/{{ thumb }}" loading="lazy"></a>
+		{% endfor %}
+		{% endfor %}
+	</div>
+	{% endif %}
+
+</article>
+{% endblock %}
